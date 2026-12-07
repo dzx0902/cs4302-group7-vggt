@@ -1,0 +1,549 @@
+{
+  "modes": [
+    "baseline",
+    "pos_reuse",
+    "head_parallel",
+    "frame_parallel"
+  ],
+  "warmup": 1,
+  "repetitions": 2,
+  "dtype": "float32",
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post8",
+  "devices": "0,1",
+  "cases": {
+    "kitchen_3": {
+      "baseline": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/04.png"
+        ],
+        "input_sha256": "d70d81588a05cccede612be10421d5b26c0fc267cfdc7381acd16aa748af216f",
+        "forward_ms": [
+          1048.9481771364808,
+          1047.9017850011587
+        ],
+        "peak_allocated_bytes": [
+          6158392832
+        ],
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "track": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "vis": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        },
+        "position_cache": {},
+        "communication_sample": {},
+        "module_diagnostic_ms": [
+          {
+            "aggregator": 158.32010842859745,
+            "camera_head": 5.957475863397121,
+            "depth_head": 441.47022534161806,
+            "point_head": 441.8216748163104
+          }
+        ]
+      },
+      "pos_reuse": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/04.png"
+        ],
+        "input_sha256": "d70d81588a05cccede612be10421d5b26c0fc267cfdc7381acd16aa748af216f",
+        "forward_ms": [
+          610.2102929726243,
+          610.6189815327525
+        ],
+        "peak_allocated_bytes": [
+          6181850624
+        ],
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "track": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "vis": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        },
+        "position_cache": {
+          "hits": 6,
+          "misses": 4
+        },
+        "communication_sample": {},
+        "module_diagnostic_ms": [
+          {
+            "aggregator": 158.12415163964033,
+            "camera_head": 5.936131812632084,
+            "depth_head": 424.8507162556052,
+            "point_head": 21.5072063729167
+          }
+        ]
+      },
+      "head_parallel": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/04.png"
+        ],
+        "input_sha256": "d70d81588a05cccede612be10421d5b26c0fc267cfdc7381acd16aa748af216f",
+        "forward_ms": [
+          611.3204946741462,
+          612.5892447307706
+        ],
+        "peak_allocated_bytes": [
+          6162616832,
+          1252643840
+        ],
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "track": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "vis": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        },
+        "position_cache": {},
+        "communication_sample": {
+          "pack_and_send_ms": 5.132763646543026,
+          "feature_bytes": 90931200,
+          "return_wait_ms": 0.759512186050415,
+          "return_bytes": 8702400
+        },
+        "module_diagnostic_ms": [
+          {
+            "aggregator": 157.65782165527344,
+            "camera_head": 5.9415669441223145,
+            "depth_head": 441.78717041015625,
+            "point_head": 0.0
+          },
+          {
+            "aggregator": 0.0,
+            "camera_head": 0.0,
+            "depth_head": 0.0,
+            "point_head": 436.29095458984375
+          }
+        ]
+      },
+      "frame_parallel": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/04.png"
+        ],
+        "input_sha256": "d70d81588a05cccede612be10421d5b26c0fc267cfdc7381acd16aa748af216f",
+        "forward_ms": [
+          1048.6417133361101,
+          1050.8593246340752
+        ],
+        "peak_allocated_bytes": [
+          6158002688,
+          270437888
+        ],
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "track": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "vis": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        },
+        "position_cache": {},
+        "communication_sample": {},
+        "module_diagnostic_ms": [
+          {
+            "aggregator": 158.04286193847656,
+            "camera_head": 6.018368721008301,
+            "depth_head": 442.719482421875,
+            "point_head": 442.2192077636719
+          },
+          {
+            "aggregator": 0.0,
+            "camera_head": 0.0,
+            "depth_head": 0.0,
+            "point_head": 0.0
+          }
+        ]
+      }
+    },
+    "kitchen_9": {
+      "baseline": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png"
+        ],
+        "input_sha256": "43b91bf2c37c11690605c798a1b69f9dd8d9291965123bd89a1ed9d852c9e496",
+        "forward_ms": [
+          2277.9494989663363,
+          2274.725395254791
+        ],
+        "peak_allocated_bytes": [
+          7863234560
+        ],
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        },
+        "position_cache": {},
+        "communication_sample": {},
+        "module_diagnostic_ms": [
+          {
+            "aggregator": 479.7404631972313,
+            "camera_head": 6.378157064318657,
+            "depth_head": 895.962473936379,
+            "point_head": 897.1107201650739
+          }
+        ]
+      },
+      "pos_reuse": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png"
+        ],
+        "input_sha256": "43b91bf2c37c11690605c798a1b69f9dd8d9291965123bd89a1ed9d852c9e496",
+        "forward_ms": [
+          1018.0905647575855,
+          1014.60743509233
+        ],
+        "peak_allocated_bytes": [
+          7962893312
+        ],
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        },
+        "position_cache": {
+          "hits": 16,
+          "misses": 4
+        },
+        "communication_sample": {},
+        "module_diagnostic_ms": [
+          {
+            "aggregator": 477.0234664902091,
+            "camera_head": 6.397453136742115,
+            "depth_head": 465.06007574498653,
+            "point_head": 66.25346653163433
+          }
+        ]
+      },
+      "head_parallel": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png"
+        ],
+        "input_sha256": "43b91bf2c37c11690605c798a1b69f9dd8d9291965123bd89a1ed9d852c9e496",
+        "forward_ms": [
+          1400.973622687161,
+          1401.2080505490303
+        ],
+        "peak_allocated_bytes": [
+          7876878336,
+          2948656128
+        ],
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        },
+        "position_cache": {},
+        "communication_sample": {
+          "pack_and_send_ms": 14.782826416194439,
+          "feature_bytes": 272793600,
+          "return_wait_ms": 1.5364894643425941,
+          "return_bytes": 26107200
+        },
+        "module_diagnostic_ms": [
+          {
+            "aggregator": 476.619384765625,
+            "camera_head": 6.3524861335754395,
+            "depth_head": 902.6007690429688,
+            "point_head": 0.0
+          },
+          {
+            "aggregator": 0.0,
+            "camera_head": 0.0,
+            "depth_head": 0.0,
+            "point_head": 896.3179321289062
+          }
+        ]
+      },
+      "frame_parallel": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png"
+        ],
+        "input_sha256": "43b91bf2c37c11690605c798a1b69f9dd8d9291965123bd89a1ed9d852c9e496",
+        "forward_ms": [
+          1430.9218470007181,
+          1430.317017249763
+        ],
+        "peak_allocated_bytes": [
+          7866238976,
+          735531008
+        ],
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        },
+        "position_cache": {},
+        "communication_sample": {
+          "pack_and_send_ms": 1.7665522173047066,
+          "feature_bytes": 30310400,
+          "return_wait_ms": 0.5595115944743156,
+          "return_bytes": 4351200
+        },
+        "module_diagnostic_ms": [
+          {
+            "aggregator": 476.9736022949219,
+            "camera_head": 6.402148723602295,
+            "depth_head": 473.07611083984375,
+            "point_head": 472.23602294921875
+          },
+          {
+            "aggregator": 0.0,
+            "camera_head": 0.0,
+            "depth_head": 424.91876220703125,
+            "point_head": 424.4444274902344
+          }
+        ]
+      }
+    }
+  }
+}

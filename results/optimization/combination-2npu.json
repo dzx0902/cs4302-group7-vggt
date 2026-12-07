@@ -1,0 +1,767 @@
+{
+  "dtype": "float32",
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post8",
+  "warmup": 3,
+  "repetitions": 8,
+  "world_size": 2,
+  "devices": "0,1",
+  "cases": {
+    "kitchen_3": {
+      "reuse_head": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/04.png"
+        ],
+        "input_sha256": "d70d81588a05cccede612be10421d5b26c0fc267cfdc7381acd16aa748af216f",
+        "forward_ms": [
+          594.8548251762986,
+          595.087731257081,
+          594.9313482269645,
+          595.2667444944382,
+          598.020232282579,
+          595.437552779913,
+          595.7600753754377,
+          594.5763597264886
+        ],
+        "peak_allocated_bytes": [
+          6171680768,
+          1394427904
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 5.134077742695808,
+          "feature_bytes": 90931200,
+          "return_wait_ms": 0.5864622071385384,
+          "return_bytes": 8702400
+        },
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "track": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "vis": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      },
+      "reuse_frame": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/04.png"
+        ],
+        "input_sha256": "d70d81588a05cccede612be10421d5b26c0fc267cfdc7381acd16aa748af216f",
+        "forward_ms": [
+          610.2707078680396,
+          610.4790968820453,
+          610.8911745250225,
+          613.3357137441635,
+          610.5332346633077,
+          610.7963537797332,
+          610.4644071310759,
+          610.3710122406483
+        ],
+        "peak_allocated_bytes": [
+          6181644288,
+          269914112
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {},
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "track": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "vis": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      }
+    },
+    "kitchen_8": {
+      "reuse_head": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png"
+        ],
+        "input_sha256": "250d7df7c8f6f6e6be96ed3d141b0a1480a5982ea7275251e849469a057fd665",
+        "forward_ms": [
+          895.5900715664029,
+          895.414412021637,
+          896.6602059081197,
+          895.6533623859286,
+          895.1010350137949,
+          899.4164112955332,
+          895.857016555965,
+          895.6440398469567
+        ],
+        "peak_allocated_bytes": [
+          7848857600,
+          3055015936
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 13.166667893528938,
+          "feature_bytes": 242483200,
+          "return_wait_ms": 1.32084172219038,
+          "return_bytes": 23206400
+        },
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      },
+      "reuse_frame": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png"
+        ],
+        "input_sha256": "250d7df7c8f6f6e6be96ed3d141b0a1480a5982ea7275251e849469a057fd665",
+        "forward_ms": [
+          932.350279763341,
+          932.6550187543035,
+          933.3777679130435,
+          933.0381052568555,
+          932.8414555639029,
+          933.9066836982965,
+          932.2660872712731,
+          932.1936378255486
+        ],
+        "peak_allocated_bytes": [
+          7931347456,
+          280792064
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {},
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      }
+    },
+    "kitchen_9": {
+      "reuse_head": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png"
+        ],
+        "input_sha256": "43b91bf2c37c11690605c798a1b69f9dd8d9291965123bd89a1ed9d852c9e496",
+        "forward_ms": [
+          969.1105848178267,
+          969.4157298654318,
+          968.6941616237164,
+          968.7038194388151,
+          968.6295036226511,
+          969.5029025897384,
+          968.794085085392,
+          969.3310568109155
+        ],
+        "peak_allocated_bytes": [
+          7883708928,
+          3088091136
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 14.796247705817223,
+          "feature_bytes": 272793600,
+          "return_wait_ms": 1.484239473938942,
+          "return_bytes": 26107200
+        },
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      },
+      "reuse_frame": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png"
+        ],
+        "input_sha256": "43b91bf2c37c11690605c798a1b69f9dd8d9291965123bd89a1ed9d852c9e496",
+        "forward_ms": [
+          998.4220797196031,
+          998.8101590424776,
+          997.9347828775644,
+          998.1424743309617,
+          999.3778560310602,
+          998.2121624052525,
+          998.368427157402,
+          999.1577053442597
+        ],
+        "peak_allocated_bytes": [
+          7965895680,
+          740388352
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 1.6857543960213661,
+          "feature_bytes": 30310400,
+          "return_wait_ms": 0.3600437194108963,
+          "return_bytes": 4351200
+        },
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      }
+    },
+    "kitchen_16": {
+      "reuse_head": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png",
+          "examples/kitchen/images/09.png",
+          "examples/kitchen/images/10.png",
+          "examples/kitchen/images/11.png",
+          "examples/kitchen/images/12.png",
+          "examples/kitchen/images/13.png",
+          "examples/kitchen/images/14.png",
+          "examples/kitchen/images/15.png"
+        ],
+        "input_sha256": "23260d028ab2f96089a8aa926875fe55019e4dff34a560e0c607077ecadc707a",
+        "forward_ms": [
+          1616.183857433498,
+          1614.803652279079,
+          1618.1074352934957,
+          1616.2440543994308,
+          1614.4672660157084,
+          1616.1347329616547,
+          1616.061033681035,
+          1615.2766710147262
+        ],
+        "peak_allocated_bytes": [
+          8237946880,
+          3431525888
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 26.02904848754406,
+          "feature_bytes": 484966400,
+          "return_wait_ms": 2.446903847157955,
+          "return_bytes": 46412800
+        },
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      },
+      "reuse_frame": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png",
+          "examples/kitchen/images/09.png",
+          "examples/kitchen/images/10.png",
+          "examples/kitchen/images/11.png",
+          "examples/kitchen/images/12.png",
+          "examples/kitchen/images/13.png",
+          "examples/kitchen/images/14.png",
+          "examples/kitchen/images/15.png"
+        ],
+        "input_sha256": "23260d028ab2f96089a8aa926875fe55019e4dff34a560e0c607077ecadc707a",
+        "forward_ms": [
+          1607.2450084611773,
+          1606.2411312013865,
+          1611.4536244422197,
+          1606.9688983261585,
+          1604.098147712648,
+          1607.123957015574,
+          1607.0092683658004,
+          1606.2001874670386
+        ],
+        "peak_allocated_bytes": [
+          8225644032,
+          3177362432
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 13.174987398087978,
+          "feature_bytes": 242483200,
+          "return_wait_ms": 1.9293390214443207,
+          "return_bytes": 34809600
+        },
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      }
+    },
+    "kitchen_25": {
+      "reuse_head": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png",
+          "examples/kitchen/images/09.png",
+          "examples/kitchen/images/10.png",
+          "examples/kitchen/images/11.png",
+          "examples/kitchen/images/12.png",
+          "examples/kitchen/images/13.png",
+          "examples/kitchen/images/14.png",
+          "examples/kitchen/images/15.png",
+          "examples/kitchen/images/16.png",
+          "examples/kitchen/images/17.png",
+          "examples/kitchen/images/18.png",
+          "examples/kitchen/images/19.png",
+          "examples/kitchen/images/20.png",
+          "examples/kitchen/images/21.png",
+          "examples/kitchen/images/22.png",
+          "examples/kitchen/images/23.png",
+          "examples/kitchen/images/24.png"
+        ],
+        "input_sha256": "57f19e9f3ec2a67adcc02552637089f48cb41b1e657ce5447b498b5894d41112",
+        "forward_ms": [
+          2790.9731958061457,
+          2793.9560059458017,
+          2792.550351470709,
+          2793.090607970953,
+          2792.443514801562,
+          2794.733762741089,
+          2792.6904186606407,
+          2793.303177691996
+        ],
+        "peak_allocated_bytes": [
+          8568664576,
+          3747242496
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 16,
+            "misses": 4
+          },
+          {
+            "hits": 16,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 40.4945183545351,
+          "feature_bytes": 757760000,
+          "return_wait_ms": 3.8224421441555023,
+          "return_bytes": 72520000
+        },
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      },
+      "reuse_frame": {
+        "images": [
+          "examples/kitchen/images/00.png",
+          "examples/kitchen/images/01.png",
+          "examples/kitchen/images/02.png",
+          "examples/kitchen/images/03.png",
+          "examples/kitchen/images/04.png",
+          "examples/kitchen/images/05.png",
+          "examples/kitchen/images/06.png",
+          "examples/kitchen/images/07.png",
+          "examples/kitchen/images/08.png",
+          "examples/kitchen/images/09.png",
+          "examples/kitchen/images/10.png",
+          "examples/kitchen/images/11.png",
+          "examples/kitchen/images/12.png",
+          "examples/kitchen/images/13.png",
+          "examples/kitchen/images/14.png",
+          "examples/kitchen/images/15.png",
+          "examples/kitchen/images/16.png",
+          "examples/kitchen/images/17.png",
+          "examples/kitchen/images/18.png",
+          "examples/kitchen/images/19.png",
+          "examples/kitchen/images/20.png",
+          "examples/kitchen/images/21.png",
+          "examples/kitchen/images/22.png",
+          "examples/kitchen/images/23.png",
+          "examples/kitchen/images/24.png"
+        ],
+        "input_sha256": "57f19e9f3ec2a67adcc02552637089f48cb41b1e657ce5447b498b5894d41112",
+        "forward_ms": [
+          2814.880669116974,
+          2815.172581933439,
+          2815.5270284041762,
+          2814.356056973338,
+          2813.717132434249,
+          2811.3841814920306,
+          2815.151883289218,
+          2815.25185611099
+        ],
+        "peak_allocated_bytes": [
+          8557812736,
+          3227977728
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 16,
+            "misses": 4
+          },
+          {
+            "hits": 16,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 14.998864382505417,
+          "feature_bytes": 272793600,
+          "return_wait_ms": 2.09217332303524,
+          "return_bytes": 39160800
+        },
+        "validation": {
+          "pose_enc": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "depth_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "world_points_conf": {
+            "exact": true,
+            "max_abs": 0.0
+          },
+          "unprojected_points": {
+            "exact": true,
+            "max_abs": 0.0
+          }
+        }
+      }
+    }
+  }
+}

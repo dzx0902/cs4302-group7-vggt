@@ -1,0 +1,899 @@
+{
+  "kitchen_3": {
+    "views": 3,
+    "input_sha256": "d70d81588a05cccede612be10421d5b26c0fc267cfdc7381acd16aa748af216f",
+    "reference_p50_ms": {
+      "a100": 597.687775734812,
+      "npu_baseline": 1047.1249790862203,
+      "single_npu_position_reuse": 610.5202389881015
+    },
+    "combinations": {
+      "reuse_head": {
+        "p50_ms": 595.1772378757596,
+        "p95_ms": 597.2291773650795,
+        "allocated_npus": 2,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          5.747825622558594,
+          1.2986621856689453
+        ],
+        "speedup_vs_npu_baseline": 1.7593498414413533,
+        "speedup_vs_single_npu_position_reuse": 1.0257788775106764,
+        "speedup_vs_a100_fp32": 1.0042181348668722,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "track",
+          "vis",
+          "conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 5.134077742695808,
+          "feature_bytes": 90931200,
+          "return_wait_ms": 0.5864622071385384,
+          "return_bytes": 8702400
+        }
+      },
+      "reuse_frame": {
+        "p50_ms": 610.5061657726765,
+        "p95_ms": 612.4801250174642,
+        "allocated_npus": 2,
+        "dpt_active_npus": 1,
+        "peak_allocated_gib_by_rank": [
+          5.757104873657227,
+          0.2513771057128906
+        ],
+        "speedup_vs_npu_baseline": 1.7151751084461937,
+        "speedup_vs_single_npu_position_reuse": 1.0000230517171063,
+        "speedup_vs_a100_fp32": 0.9790036681748479,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "track",
+          "vis",
+          "conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {}
+      },
+      "head_frame": {
+        "p50_ms": 612.5649949535728,
+        "p95_ms": 614.7440308239311,
+        "allocated_npus": 4,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          5.739136695861816,
+          1.1666154861450195,
+          0.1281418800354004,
+          0.1281423568725586
+        ],
+        "speedup_vs_npu_baseline": 1.7094104098546856,
+        "speedup_vs_single_npu_position_reuse": 0.9966619771251763,
+        "speedup_vs_a100_fp32": 0.9757132396703663,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "track",
+          "vis",
+          "conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 5.138077773153782,
+          "feature_bytes": 90931200,
+          "return_wait_ms": 0.6063031032681465,
+          "return_bytes": 8702400
+        }
+      },
+      "reuse_head_frame": {
+        "p50_ms": 595.5868377350271,
+        "p95_ms": 596.0746523924172,
+        "allocated_npus": 4,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          5.747828006744385,
+          1.174685001373291,
+          0.1281442642211914,
+          0.1281447410583496
+        ],
+        "speedup_vs_npu_baseline": 1.7581398928632466,
+        "speedup_vs_single_npu_position_reuse": 1.025073423902155,
+        "speedup_vs_a100_fp32": 1.0035275091165121,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "track",
+          "vis",
+          "conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 5.124847404658794,
+          "feature_bytes": 90931200,
+          "return_wait_ms": 0.5670906975865364,
+          "return_bytes": 8702400
+        }
+      }
+    }
+  },
+  "kitchen_8": {
+    "views": 8,
+    "input_sha256": "250d7df7c8f6f6e6be96ed3d141b0a1480a5982ea7275251e849469a057fd665",
+    "reference_p50_ms": {
+      "a100": 1382.3244541417807,
+      "npu_baseline": 1364.664098713547,
+      "single_npu_position_reuse": 933.0426943488419
+    },
+    "combinations": {
+      "reuse_head": {
+        "p50_ms": 895.6487011164427,
+        "p95_ms": 898.4517394099385,
+        "allocated_npus": 2,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.309818267822266,
+          2.845205307006836
+        ],
+        "speedup_vs_npu_baseline": 1.5236599986272161,
+        "speedup_vs_single_npu_position_reuse": 1.0417507368522803,
+        "speedup_vs_a100_fp32": 1.5433779476469822,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 13.166667893528938,
+          "feature_bytes": 242483200,
+          "return_wait_ms": 1.32084172219038,
+          "return_bytes": 23206400
+        }
+      },
+      "reuse_frame": {
+        "p50_ms": 932.7482371591032,
+        "p95_ms": 933.721563173458,
+        "allocated_npus": 2,
+        "dpt_active_npus": 1,
+        "peak_allocated_gib_by_rank": [
+          7.386642932891846,
+          0.2615079879760742
+        ],
+        "speedup_vs_npu_baseline": 1.463057279925762,
+        "speedup_vs_single_npu_position_reuse": 1.0003156877472485,
+        "speedup_vs_a100_fp32": 1.4819909586234805,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {}
+      },
+      "head_frame": {
+        "p50_ms": 913.2418329827487,
+        "p95_ms": 914.0208575408906,
+        "allocated_npus": 4,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.302804470062256,
+          2.715345859527588,
+          0.13800907135009766,
+          0.13800954818725586
+        ],
+        "speedup_vs_npu_baseline": 1.494307476319173,
+        "speedup_vs_single_npu_position_reuse": 1.0216819473779704,
+        "speedup_vs_a100_fp32": 1.5136455692430955,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 13.169421814382076,
+          "feature_bytes": 242483200,
+          "return_wait_ms": 3.5326462239027023,
+          "return_bytes": 23206400
+        }
+      },
+      "reuse_head_frame": {
+        "p50_ms": 896.3500270619988,
+        "p95_ms": 897.768817236647,
+        "allocated_npus": 4,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.309819221496582,
+          2.7217087745666504,
+          0.13800907135009766,
+          0.13800954818725586
+        ],
+        "speedup_vs_npu_baseline": 1.5224678501841065,
+        "speedup_vs_single_npu_position_reuse": 1.0409356458738692,
+        "speedup_vs_a100_fp32": 1.5421703714035455,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 13.16867396235466,
+          "feature_bytes": 242483200,
+          "return_wait_ms": 1.3197539374232292,
+          "return_bytes": 23206400
+        }
+      }
+    }
+  },
+  "kitchen_9": {
+    "views": 9,
+    "input_sha256": "43b91bf2c37c11690605c798a1b69f9dd8d9291965123bd89a1ed9d852c9e496",
+    "reference_p50_ms": {
+      "a100": 1581.1494074296206,
+      "npu_baseline": 2276.923411991447,
+      "single_npu_position_reuse": 1014.4954160787165
+    },
+    "combinations": {
+      "reuse_head": {
+        "p50_ms": 968.9523349516094,
+        "p95_ms": 969.4723921362311,
+        "allocated_npus": 2,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.342276096343994,
+          2.876008987426758
+        ],
+        "speedup_vs_npu_baseline": 2.3498817535799215,
+        "speedup_vs_single_npu_position_reuse": 1.0470023957673642,
+        "speedup_vs_a100_fp32": 1.6318134033998537,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 14.796247705817223,
+          "feature_bytes": 272793600,
+          "return_wait_ms": 1.484239473938942,
+          "return_bytes": 26107200
+        }
+      },
+      "reuse_frame": {
+        "p50_ms": 998.3952534385026,
+        "p95_ms": 999.30080329068,
+        "allocated_npus": 2,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.418818473815918,
+          0.6895403861999512
+        ],
+        "speedup_vs_npu_baseline": 2.2805831699917003,
+        "speedup_vs_single_npu_position_reuse": 1.0161260408488166,
+        "speedup_vs_a100_fp32": 1.5836908298432866,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 1.6857543960213661,
+          "feature_bytes": 30310400,
+          "return_wait_ms": 0.3600437194108963,
+          "return_bytes": 4351200
+        }
+      },
+      "head_frame": {
+        "p50_ms": 978.5949708893895,
+        "p95_ms": 979.5988770667464,
+        "allocated_npus": 4,
+        "dpt_active_npus": 4,
+        "peak_allocated_gib_by_rank": [
+          7.337621688842773,
+          2.717372417449951,
+          0.5596785545349121,
+          0.5596790313720703
+        ],
+        "speedup_vs_npu_baseline": 2.3267270727153653,
+        "speedup_vs_single_npu_position_reuse": 1.0366857037459523,
+        "speedup_vs_a100_fp32": 1.6157342460002666,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 16.298272646963596,
+          "feature_bytes": 303104000,
+          "return_wait_ms": 1.5882011502981186,
+          "return_bytes": 27557600
+        }
+      },
+      "reuse_head_frame": {
+        "p50_ms": 962.5316145829856,
+        "p95_ms": 963.6701732408255,
+        "allocated_npus": 4,
+        "dpt_active_npus": 4,
+        "peak_allocated_gib_by_rank": [
+          7.343985080718994,
+          2.7237353324890137,
+          0.566042423248291,
+          0.5660429000854492
+        ],
+        "speedup_vs_npu_baseline": 2.3655570139147257,
+        "speedup_vs_single_npu_position_reuse": 1.0539865919294964,
+        "speedup_vs_a100_fp32": 1.6426986744894083,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 16.29964355379343,
+          "feature_bytes": 303104000,
+          "return_wait_ms": 1.54881551861763,
+          "return_bytes": 27557600
+        }
+      }
+    }
+  },
+  "kitchen_16": {
+    "views": 16,
+    "input_sha256": "23260d028ab2f96089a8aa926875fe55019e4dff34a560e0c607077ecadc707a",
+    "reference_p50_ms": {
+      "a100": 3226.8187873996794,
+      "npu_baseline": 2984.0175374411047,
+      "single_npu_position_reuse": 1707.1585063822567
+    },
+    "combinations": {
+      "reuse_head": {
+        "p50_ms": 1616.0978833213449,
+        "p95_ms": 1617.455251980573,
+        "allocated_npus": 2,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.672185897827148,
+          3.195857524871826
+        ],
+        "speedup_vs_npu_baseline": 1.8464336648399426,
+        "speedup_vs_single_npu_position_reuse": 1.0563459825055692,
+        "speedup_vs_a100_fp32": 1.9966728628887505,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 26.02904848754406,
+          "feature_bytes": 484966400,
+          "return_wait_ms": 2.446903847157955,
+          "return_bytes": 46412800
+        }
+      },
+      "reuse_frame": {
+        "p50_ms": 1606.9890833459795,
+        "p95_ms": 1609.980608848855,
+        "allocated_npus": 2,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.6607279777526855,
+          2.9591493606567383
+        ],
+        "speedup_vs_npu_baseline": 1.8568996941957792,
+        "speedup_vs_single_npu_position_reuse": 1.0623336051715486,
+        "speedup_vs_a100_fp32": 2.0079904840927636,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 13.174987398087978,
+          "feature_bytes": 242483200,
+          "return_wait_ms": 1.9293390214443207,
+          "return_bytes": 34809600
+        }
+      },
+      "head_frame": {
+        "p50_ms": 1594.716307707131,
+        "p95_ms": 1596.5271485969424,
+        "allocated_npus": 4,
+        "dpt_active_npus": 4,
+        "peak_allocated_gib_by_rank": [
+          7.57996129989624,
+          2.731555461883545,
+          2.732835292816162,
+          2.7328357696533203
+        ],
+        "speedup_vs_npu_baseline": 1.8711902066967,
+        "speedup_vs_single_npu_position_reuse": 1.0705092173019752,
+        "speedup_vs_a100_fp32": 2.0234437760526642,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 38.43410685658455,
+          "feature_bytes": 727449600,
+          "return_wait_ms": 3.070114180445671,
+          "return_bytes": 58016000
+        }
+      },
+      "reuse_head_frame": {
+        "p50_ms": 1577.9122528620064,
+        "p95_ms": 1578.7359850481153,
+        "allocated_npus": 4,
+        "dpt_active_npus": 4,
+        "peak_allocated_gib_by_rank": [
+          7.585996627807617,
+          2.7379183769226074,
+          2.7391982078552246,
+          2.739198684692383
+        ],
+        "speedup_vs_npu_baseline": 1.8911175396659188,
+        "speedup_vs_single_npu_position_reuse": 1.0819096583386207,
+        "speedup_vs_a100_fp32": 2.0449925409647447,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          },
+          {
+            "hits": 1,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 38.433256559073925,
+          "feature_bytes": 727449600,
+          "return_wait_ms": 3.076084889471531,
+          "return_bytes": 58016000
+        }
+      }
+    }
+  },
+  "kitchen_25": {
+    "views": 25,
+    "input_sha256": "57f19e9f3ec2a67adcc02552637089f48cb41b1e657ce5447b498b5894d41112",
+    "reference_p50_ms": {
+      "a100": 5849.236136069521,
+      "npu_baseline": 5872.6682756096125,
+      "single_npu_position_reuse": 2928.384206723422
+    },
+    "combinations": {
+      "reuse_head": {
+        "p50_ms": 2792.890513315797,
+        "p95_ms": 2794.4615478627384,
+        "allocated_npus": 2,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.980190753936768,
+          3.489891529083252
+        ],
+        "speedup_vs_npu_baseline": 2.1027205497710035,
+        "speedup_vs_single_npu_position_reuse": 1.0485137862589404,
+        "speedup_vs_a100_fp32": 2.094330625630271,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 16,
+            "misses": 4
+          },
+          {
+            "hits": 16,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 40.4945183545351,
+          "feature_bytes": 757760000,
+          "return_wait_ms": 3.8224421441555023,
+          "return_bytes": 72520000
+        }
+      },
+      "reuse_frame": {
+        "p50_ms": 2815.016276203096,
+        "p95_ms": 2815.430718101561,
+        "allocated_npus": 2,
+        "dpt_active_npus": 2,
+        "peak_allocated_gib_by_rank": [
+          7.970084190368652,
+          3.006288528442383
+        ],
+        "speedup_vs_npu_baseline": 2.0861933642283192,
+        "speedup_vs_single_npu_position_reuse": 1.0402725666201962,
+        "speedup_vs_a100_fp32": 2.077869384101392,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 16,
+            "misses": 4
+          },
+          {
+            "hits": 16,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 14.998864382505417,
+          "feature_bytes": 272793600,
+          "return_wait_ms": 2.09217332303524,
+          "return_bytes": 39160800
+        }
+      },
+      "head_frame": {
+        "p50_ms": 3170.8392556756735,
+        "p95_ms": 3172.418489214033,
+        "allocated_npus": 4,
+        "dpt_active_npus": 4,
+        "peak_allocated_gib_by_rank": [
+          7.8997955322265625,
+          3.019522190093994,
+          2.7783851623535156,
+          2.778385639190674
+        ],
+        "speedup_vs_npu_baseline": 1.8520864042848513,
+        "speedup_vs_single_npu_position_reuse": 0.9235360012279819,
+        "speedup_vs_a100_fp32": 1.8446965186266147,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          },
+          {
+            "hits": 0,
+            "misses": 0
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 55.49201276153326,
+          "feature_bytes": 1030553600,
+          "return_wait_ms": 4.45705559104681,
+          "return_bytes": 85573600
+        }
+      },
+      "reuse_head_frame": {
+        "p50_ms": 2739.271863363683,
+        "p95_ms": 2741.6583084966987,
+        "allocated_npus": 4,
+        "dpt_active_npus": 4,
+        "peak_allocated_gib_by_rank": [
+          7.992609977722168,
+          3.1123361587524414,
+          2.784748077392578,
+          2.7847485542297363
+        ],
+        "speedup_vs_npu_baseline": 2.143879311197057,
+        "speedup_vs_single_npu_position_reuse": 1.0690374496555148,
+        "speedup_vs_a100_fp32": 2.1353251622447447,
+        "exact_outputs": [
+          "pose_enc",
+          "depth",
+          "depth_conf",
+          "world_points",
+          "world_points_conf",
+          "unprojected_points"
+        ],
+        "cache_by_rank": [
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          },
+          {
+            "hits": 6,
+            "misses": 4
+          }
+        ],
+        "communication_sample": {
+          "pack_and_send_ms": 55.48946186900139,
+          "feature_bytes": 1030553600,
+          "return_wait_ms": 4.481620155274868,
+          "return_bytes": 85573600
+        }
+      }
+    }
+  }
+}

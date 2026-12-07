@@ -1,0 +1,430 @@
+{
+  "cases": {
+    "images_kitchen": {
+      "frames": 25,
+      "image_paths": [
+        "00.png",
+        "01.png",
+        "02.png",
+        "03.png",
+        "04.png",
+        "05.png",
+        "06.png",
+        "07.png",
+        "08.png",
+        "09.png",
+        "10.png",
+        "11.png",
+        "12.png",
+        "13.png",
+        "14.png",
+        "15.png",
+        "16.png",
+        "17.png",
+        "18.png",
+        "19.png",
+        "20.png",
+        "21.png",
+        "22.png",
+        "23.png",
+        "24.png"
+      ],
+      "input_sha256": "57f19e9f3ec2a67adcc02552637089f48cb41b1e657ce5447b498b5894d41112",
+      "depth_absrel_percent": 0.11453309393156944,
+      "depth_rmse": 0.004374976714015635,
+      "depth_valid_pixel_count": 4532500,
+      "direct_point_distance_p95": 0.0062021909022830085,
+      "unprojected_point_distance_p95": 0.006702903494180041,
+      "max_rotation_difference_deg": 0.12558044498089393,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 600,
+        "both_visible_count": 273,
+        "visibility_agreement_percent": 99.16666666666667,
+        "distance_p50_px_common": 0.14010486257317045,
+        "distance_p95_px_common": 0.5534215578118723
+      }
+    },
+    "images_llff_fern": {
+      "frames": 20,
+      "image_paths": [
+        "000.png",
+        "001.png",
+        "002.png",
+        "003.png",
+        "004.png",
+        "005.png",
+        "006.png",
+        "007.png",
+        "008.png",
+        "009.png",
+        "010.png",
+        "011.png",
+        "012.png",
+        "013.png",
+        "014.png",
+        "015.png",
+        "016.png",
+        "017.png",
+        "018.png",
+        "019.png"
+      ],
+      "input_sha256": "2f35fb4720b2dabe98357d97a3dc99e114c2ebf04fc16693fd14d25951af4fd6",
+      "depth_absrel_percent": 0.12264188386965504,
+      "depth_rmse": 0.00574852692471604,
+      "depth_valid_pixel_count": 4061120,
+      "direct_point_distance_p95": 0.008024620564519693,
+      "unprojected_point_distance_p95": 0.005982914267758577,
+      "max_rotation_difference_deg": 0.021542506589070174,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 475,
+        "both_visible_count": 422,
+        "visibility_agreement_percent": 99.57894736842105,
+        "distance_p50_px_common": 0.08379560307544638,
+        "distance_p95_px_common": 0.30770170262409713
+      }
+    },
+    "images_llff_flower": {
+      "frames": 25,
+      "image_paths": [
+        "000.png",
+        "001.png",
+        "002.png",
+        "003.png",
+        "004.png",
+        "005.png",
+        "006.png",
+        "007.png",
+        "008.png",
+        "009.png",
+        "010.png",
+        "011.png",
+        "012.png",
+        "013.png",
+        "014.png",
+        "015.png",
+        "016.png",
+        "017.png",
+        "018.png",
+        "019.png",
+        "020.png",
+        "021.png",
+        "022.png",
+        "023.png",
+        "024.png"
+      ],
+      "input_sha256": "cff1edc0d28a698ca413633dd548d8d4b382316b547597f6376d492043d06e36",
+      "depth_absrel_percent": 0.16101327176145658,
+      "depth_rmse": 0.0034791834243564305,
+      "depth_valid_pixel_count": 5076400,
+      "direct_point_distance_p95": 0.00523846852562435,
+      "unprojected_point_distance_p95": 0.004964296092643251,
+      "max_rotation_difference_deg": 0.016581246575836903,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 600,
+        "both_visible_count": 395,
+        "visibility_agreement_percent": 97.83333333333334,
+        "distance_p50_px_common": 0.09410531170146964,
+        "distance_p95_px_common": 0.24627787939546944
+      }
+    },
+    "images_room": {
+      "frames": 8,
+      "image_paths": [
+        "no_overlap_1.png",
+        "no_overlap_2.jpg",
+        "no_overlap_3.jpg",
+        "no_overlap_4.jpg",
+        "no_overlap_5.jpg",
+        "no_overlap_6.jpg",
+        "no_overlap_7.jpg",
+        "no_overlap_8.jpg"
+      ],
+      "input_sha256": "f3196480278de8caeb939396c47f79137e3a8e6b367a848b03a9383491f61863",
+      "depth_absrel_percent": 0.14933173778700368,
+      "depth_rmse": 0.0013781500741338471,
+      "depth_valid_pixel_count": 1624448,
+      "direct_point_distance_p95": 0.006014963202967449,
+      "unprojected_point_distance_p95": 0.006250842560057626,
+      "max_rotation_difference_deg": 0.20225520015029103,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 175,
+        "both_visible_count": 11,
+        "visibility_agreement_percent": 100.0,
+        "distance_p50_px_common": 0.9690661806370321,
+        "distance_p95_px_common": 1.930900700610009
+      }
+    },
+    "images_single_cartoon": {
+      "frames": 1,
+      "image_paths": [
+        "model_was_never_trained_on_single_image_or_cartoon.jpg"
+      ],
+      "input_sha256": "a1478217384e6eeff1a061fed6592e3cdc13f01380b3ad5cf91d135eadd1e805",
+      "depth_absrel_percent": 0.11552190964021708,
+      "depth_rmse": 0.0030501274490187915,
+      "depth_valid_pixel_count": 268324,
+      "direct_point_distance_p95": 0.006899363999323144,
+      "unprojected_point_distance_p95": 0.006043905172088927,
+      "max_rotation_difference_deg": 0.011291374541677147
+    },
+    "images_single_oil_painting": {
+      "frames": 1,
+      "image_paths": [
+        "model_was_never_trained_on_single_image_or_oil_painting.png"
+      ],
+      "input_sha256": "21f3ae5c04886ae123f58b40cb13550ebcfb63cb87f22cf17c0a94f982ea9d59",
+      "depth_absrel_percent": 0.6049417827936483,
+      "depth_rmse": 0.008378287132368408,
+      "depth_valid_pixel_count": 174048,
+      "direct_point_distance_p95": 0.020053073412718603,
+      "unprojected_point_distance_p95": 0.018086687095190183,
+      "max_rotation_difference_deg": 0.008583674133365507
+    },
+    "pair_kitchen": {
+      "frames": 2,
+      "image_paths": [
+        "00.png",
+        "01.png"
+      ],
+      "input_sha256": "c9fc80ca7b1127fe285a97a6df2775320b388051ff29138f45b485492c9ab111",
+      "depth_absrel_percent": 0.19256889514911749,
+      "depth_rmse": 0.004648675177696331,
+      "depth_valid_pixel_count": 362600,
+      "direct_point_distance_p95": 0.011701313055408029,
+      "unprojected_point_distance_p95": 0.010701647546332467,
+      "max_rotation_difference_deg": 0.052597911425083174,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 25,
+        "both_visible_count": 25,
+        "visibility_agreement_percent": 100.0,
+        "distance_p50_px_common": 0.2130170500618959,
+        "distance_p95_px_common": 3.355918334710737
+      }
+    },
+    "pair_llff_fern": {
+      "frames": 2,
+      "image_paths": [
+        "000.png",
+        "001.png"
+      ],
+      "input_sha256": "42de132d277419eb3e93f725f62c43ae33db4b63c043eecd8a3c78c06801de6a",
+      "depth_absrel_percent": 0.14594738361326748,
+      "depth_rmse": 0.004085565844983591,
+      "depth_valid_pixel_count": 406112,
+      "direct_point_distance_p95": 0.009092927334681054,
+      "unprojected_point_distance_p95": 0.006923417583927753,
+      "max_rotation_difference_deg": 0.012733865848191354,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 25,
+        "both_visible_count": 25,
+        "visibility_agreement_percent": 100.0,
+        "distance_p50_px_common": 0.05973955252667946,
+        "distance_p95_px_common": 0.17010797915032094
+      }
+    },
+    "pair_llff_flower": {
+      "frames": 2,
+      "image_paths": [
+        "000.png",
+        "001.png"
+      ],
+      "input_sha256": "168988539d886d717a4d9b53516cb961c59cf5e9c6a01ff0b7b7f5979db11a8e",
+      "depth_absrel_percent": 0.16722851086871568,
+      "depth_rmse": 0.002436136185502603,
+      "depth_valid_pixel_count": 406112,
+      "direct_point_distance_p95": 0.0038910125314394594,
+      "unprojected_point_distance_p95": 0.004656356536637126,
+      "max_rotation_difference_deg": 0.01006065138281273,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 25,
+        "both_visible_count": 25,
+        "visibility_agreement_percent": 100.0,
+        "distance_p50_px_common": 0.06859463671586885,
+        "distance_p95_px_common": 0.1732285196126621
+      }
+    },
+    "video_Colosseum": {
+      "frames": 5,
+      "image_paths": [
+        "00000.png",
+        "00125.png",
+        "00275.png",
+        "00400.png",
+        "00550.png"
+      ],
+      "input_sha256": "c0d7a36636237b794b3ad4f366cc92e06f6560e409505a8dbd6a432a24cfce65",
+      "depth_absrel_percent": 0.10638590564190888,
+      "depth_rmse": 0.0010436760761566744,
+      "depth_valid_pixel_count": 761460,
+      "direct_point_distance_p95": 0.0021717244246468306,
+      "unprojected_point_distance_p95": 0.0020454686808479812,
+      "max_rotation_difference_deg": 0.019371915752568115,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 100,
+        "both_visible_count": 100,
+        "visibility_agreement_percent": 100.0,
+        "distance_p50_px_common": 0.05698364366988164,
+        "distance_p95_px_common": 0.16815909663160356
+      }
+    },
+    "video_fern": {
+      "frames": 5,
+      "image_paths": [
+        "00000.png",
+        "00004.png",
+        "00009.png",
+        "00014.png",
+        "00019.png"
+      ],
+      "input_sha256": "31b828799bef2f264af2fa656bb946d87370b5ec4393190dfe33a76124ca8902",
+      "depth_absrel_percent": 0.11108857912980827,
+      "depth_rmse": 0.004875184426831098,
+      "depth_valid_pixel_count": 1015280,
+      "direct_point_distance_p95": 0.005197058893227861,
+      "unprojected_point_distance_p95": 0.004121318563824213,
+      "max_rotation_difference_deg": 0.030124642458160975,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 100,
+        "both_visible_count": 94,
+        "visibility_agreement_percent": 99.0,
+        "distance_p50_px_common": 0.09740486874212756,
+        "distance_p95_px_common": 0.303386026028703
+      }
+    },
+    "video_great_wall": {
+      "frames": 5,
+      "image_paths": [
+        "00000.png",
+        "00048.png",
+        "00120.png",
+        "00192.png",
+        "00264.png"
+      ],
+      "input_sha256": "508332559e5f169f84f44eaf350df62e0748dccc75512be56dad4c923357d3fb",
+      "depth_absrel_percent": 0.8282966569441974,
+      "depth_rmse": 0.021988867363451885,
+      "depth_valid_pixel_count": 761460,
+      "direct_point_distance_p95": 0.023231156045361214,
+      "unprojected_point_distance_p95": 0.04773553105417973,
+      "max_rotation_difference_deg": 0.05893638779051287,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 100,
+        "both_visible_count": 51,
+        "visibility_agreement_percent": 99.0,
+        "distance_p50_px_common": 0.1735663619666502,
+        "distance_p95_px_common": 1.3341198442806097
+      }
+    },
+    "video_kitchen": {
+      "frames": 5,
+      "image_paths": [
+        "00000.png",
+        "00006.png",
+        "00012.png",
+        "00018.png",
+        "00024.png"
+      ],
+      "input_sha256": "4b177bbc9b7ce6a274de4c43d136a35d4f8f1b17c1a5ef015f1fca4442e6a229",
+      "depth_absrel_percent": 0.13167711113962072,
+      "depth_rmse": 0.003333840199400239,
+      "depth_valid_pixel_count": 906500,
+      "direct_point_distance_p95": 0.007085473376113422,
+      "unprojected_point_distance_p95": 0.006476892620324759,
+      "max_rotation_difference_deg": 0.1346713725408202,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 100,
+        "both_visible_count": 34,
+        "visibility_agreement_percent": 98.0,
+        "distance_p50_px_common": 0.19910707888743742,
+        "distance_p95_px_common": 0.6716321001831204
+      }
+    },
+    "video_pyramid": {
+      "frames": 5,
+      "image_paths": [
+        "00000.png",
+        "00203.png",
+        "00435.png",
+        "00638.png",
+        "00870.png"
+      ],
+      "input_sha256": "ae7eaf86ee8ade311781090fc09651c50add3f2601fcb657ae9cb5f53bf1afa2",
+      "depth_absrel_percent": 0.08638088908281255,
+      "depth_rmse": 0.0011535764141379706,
+      "depth_valid_pixel_count": 1341620,
+      "direct_point_distance_p95": 0.0015683419871938933,
+      "unprojected_point_distance_p95": 0.002721502205551591,
+      "max_rotation_difference_deg": 0.13227642071544882,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 100,
+        "both_visible_count": 39,
+        "visibility_agreement_percent": 99.0,
+        "distance_p50_px_common": 0.2521658339582539,
+        "distance_p95_px_common": 1.0052949561778517
+      }
+    },
+    "video_room": {
+      "frames": 5,
+      "image_paths": [
+        "00000.png",
+        "00001.png",
+        "00003.png",
+        "00005.png",
+        "00007.png"
+      ],
+      "input_sha256": "929aa02f28e7dfe7bfc013f51753313aef47b4f73ba206611c3886c3bdeb9be2",
+      "depth_absrel_percent": 0.1311704383713106,
+      "depth_rmse": 0.0012698443170047267,
+      "depth_valid_pixel_count": 1015280,
+      "direct_point_distance_p95": 0.0050732030851065625,
+      "unprojected_point_distance_p95": 0.004726107237022316,
+      "max_rotation_difference_deg": 0.17799772661836974,
+      "tracking": {
+        "query_count": 25,
+        "target_point_count": 100,
+        "both_visible_count": 7,
+        "visibility_agreement_percent": 100.0,
+        "distance_p50_px_common": 0.657106414060778,
+        "distance_p95_px_common": 2.3314540287053567
+      }
+    },
+    "video_single_cartoon": {
+      "frames": 1,
+      "image_paths": [
+        "00000.png"
+      ],
+      "input_sha256": "0b4582b07c570f40b16f515d13f7578fb7d1b31fd7bb849caa6800fc151563c5",
+      "depth_absrel_percent": 0.10155429940496967,
+      "depth_rmse": 0.002224385052967107,
+      "depth_valid_pixel_count": 268324,
+      "direct_point_distance_p95": 0.005907417376883876,
+      "unprojected_point_distance_p95": 0.004799185890930855,
+      "max_rotation_difference_deg": 0.011552029137826322
+    },
+    "video_single_oil_painting": {
+      "frames": 1,
+      "image_paths": [
+        "00000.png"
+      ],
+      "input_sha256": "6c9fee8f7fce6488a3bc74786db169c1d24f33537a43dd2bfbb5997c33c0a6db",
+      "depth_absrel_percent": 0.4872989960558089,
+      "depth_rmse": 0.006484529693848635,
+      "depth_valid_pixel_count": 174048,
+      "direct_point_distance_p95": 0.014314312657923916,
+      "unprojected_point_distance_p95": 0.013314131687828726,
+      "max_rotation_difference_deg": 0.00868999122604678
+    }
+  }
+}

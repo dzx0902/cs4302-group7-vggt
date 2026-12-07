@@ -1,0 +1,414 @@
+{
+  "device": "Ascend910B2C",
+  "device_selector": "npu:0",
+  "visible_device": "0",
+  "vggt_commit": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post8",
+  "dtype": "float32",
+  "math_settings": {
+    "conv_hf32": false,
+    "matmul_hf32": false
+  },
+  "warmup": 3,
+  "repetitions": 8,
+  "profile_repetitions": 2,
+  "cases": {
+    "kitchen_8": {
+      "image_paths": [
+        "examples/kitchen/images/00.png",
+        "examples/kitchen/images/01.png",
+        "examples/kitchen/images/02.png",
+        "examples/kitchen/images/03.png",
+        "examples/kitchen/images/04.png",
+        "examples/kitchen/images/05.png",
+        "examples/kitchen/images/06.png",
+        "examples/kitchen/images/07.png"
+      ],
+      "input_shape": [
+        8,
+        3,
+        350,
+        518
+      ],
+      "input_sha256": "250d7df7c8f6f6e6be96ed3d141b0a1480a5982ea7275251e849469a057fd665",
+      "warmup_ms": [
+        1917.094030417502,
+        1375.6060022860765,
+        1375.2825623378158
+      ],
+      "forward_ms": [
+        1374.8551532626152,
+        1374.6680608019233,
+        1375.2122912555933,
+        1374.6153470128775,
+        1374.7089877724648,
+        1375.4698503762484,
+        1375.1643234863877,
+        1375.047625042498
+      ],
+      "peak_allocated_bytes": 7830286336,
+      "profile": {
+        "forward_ms": [
+          1376.1082356795669,
+          1375.297760590911
+        ],
+        "module_ms": {
+          "aggregator": [
+            415.5999459326267,
+            414.9592397734523
+          ],
+          "camera_head": [
+            6.273412145674229,
+            6.255756132304668
+          ],
+          "depth_head": [
+            477.1221075206995,
+            477.28714533150196
+          ],
+          "point_head": [
+            476.87847167253494,
+            476.633632555604
+          ]
+        }
+      }
+    },
+    "kitchen_9": {
+      "image_paths": [
+        "examples/kitchen/images/00.png",
+        "examples/kitchen/images/01.png",
+        "examples/kitchen/images/02.png",
+        "examples/kitchen/images/03.png",
+        "examples/kitchen/images/04.png",
+        "examples/kitchen/images/05.png",
+        "examples/kitchen/images/06.png",
+        "examples/kitchen/images/07.png",
+        "examples/kitchen/images/08.png"
+      ],
+      "input_shape": [
+        9,
+        3,
+        350,
+        518
+      ],
+      "input_sha256": "43b91bf2c37c11690605c798a1b69f9dd8d9291965123bd89a1ed9d852c9e496",
+      "warmup_ms": [
+        2313.8923747465014,
+        2275.3219958394766,
+        2275.75777284801
+      ],
+      "forward_ms": [
+        2279.288032092154,
+        2278.1719928607345,
+        2276.348198764026,
+        2279.4857285916805,
+        2278.287543915212,
+        2277.7267834171653,
+        2278.006177395582,
+        2277.473504655063
+      ],
+      "peak_allocated_bytes": 7864762368,
+      "profile": {
+        "forward_ms": [
+          2277.297274209559,
+          2277.181309647858
+        ],
+        "module_ms": {
+          "aggregator": [
+            476.3464145362377,
+            477.5268454104662
+          ],
+          "camera_head": [
+            6.4042704179883,
+            6.408318877220154
+          ],
+          "depth_head": [
+            897.2164755687118,
+            896.5598288923502
+          ],
+          "point_head": [
+            897.1424577757716,
+            896.5158956125379
+          ]
+        }
+      }
+    },
+    "kitchen_12": {
+      "image_paths": [
+        "examples/kitchen/images/00.png",
+        "examples/kitchen/images/01.png",
+        "examples/kitchen/images/02.png",
+        "examples/kitchen/images/03.png",
+        "examples/kitchen/images/04.png",
+        "examples/kitchen/images/05.png",
+        "examples/kitchen/images/06.png",
+        "examples/kitchen/images/07.png",
+        "examples/kitchen/images/08.png",
+        "examples/kitchen/images/09.png",
+        "examples/kitchen/images/10.png",
+        "examples/kitchen/images/11.png"
+      ],
+      "input_shape": [
+        12,
+        3,
+        350,
+        518
+      ],
+      "input_sha256": "758d9739c383c6725d7847cda0f523ddb6a039af08f4419e589aa8901587a543",
+      "warmup_ms": [
+        2583.747036755085,
+        2583.4220871329308,
+        2583.5922276601195
+      ],
+      "forward_ms": [
+        2583.4414307028055,
+        2583.0240035429597,
+        2584.6958104521036,
+        2585.424307733774,
+        2585.342099890113,
+        2582.932180725038,
+        2583.684760145843,
+        2582.968075759709
+      ],
+      "peak_allocated_bytes": 7968218112,
+      "profile": {
+        "forward_ms": [
+          2583.392834290862,
+          2583.0806232988834
+        ],
+        "module_ms": {
+          "aggregator": [
+            725.4830254241824,
+            725.2042200416327
+          ],
+          "camera_head": [
+            6.676658056676388,
+            6.64245430380106
+          ],
+          "depth_head": [
+            925.4899341613054,
+            925.2291889861226
+          ],
+          "point_head": [
+            925.5681531503797,
+            925.8433459326625
+          ]
+        }
+      }
+    },
+    "kitchen_16": {
+      "image_paths": [
+        "examples/kitchen/images/00.png",
+        "examples/kitchen/images/01.png",
+        "examples/kitchen/images/02.png",
+        "examples/kitchen/images/03.png",
+        "examples/kitchen/images/04.png",
+        "examples/kitchen/images/05.png",
+        "examples/kitchen/images/06.png",
+        "examples/kitchen/images/07.png",
+        "examples/kitchen/images/08.png",
+        "examples/kitchen/images/09.png",
+        "examples/kitchen/images/10.png",
+        "examples/kitchen/images/11.png",
+        "examples/kitchen/images/12.png",
+        "examples/kitchen/images/13.png",
+        "examples/kitchen/images/14.png",
+        "examples/kitchen/images/15.png"
+      ],
+      "input_shape": [
+        16,
+        3,
+        350,
+        518
+      ],
+      "input_sha256": "23260d028ab2f96089a8aa926875fe55019e4dff34a560e0c607077ecadc707a",
+      "warmup_ms": [
+        2984.1794166713953,
+        2978.998432867229,
+        2980.1935143768787
+      ],
+      "forward_ms": [
+        2980.3418247029185,
+        2977.781970053911,
+        2979.012602008879,
+        2980.140130035579,
+        2978.5992819815874,
+        2981.0255523771048,
+        2981.351441703737,
+        2977.7362616732717
+      ],
+      "peak_allocated_bytes": 8125274112,
+      "profile": {
+        "forward_ms": [
+          2979.184763506055,
+          2986.415408551693
+        ],
+        "module_ms": {
+          "aggregator": [
+            1067.2779437154531,
+            1074.4301918894053
+          ],
+          "camera_head": [
+            6.165122613310814,
+            6.202549673616886
+          ],
+          "depth_head": [
+            950.1531254500151,
+            950.6100146099925
+          ],
+          "point_head": [
+            955.4133666679263,
+            955.0139475613832
+          ]
+        }
+      }
+    },
+    "kitchen_20": {
+      "image_paths": [
+        "examples/kitchen/images/00.png",
+        "examples/kitchen/images/01.png",
+        "examples/kitchen/images/02.png",
+        "examples/kitchen/images/03.png",
+        "examples/kitchen/images/04.png",
+        "examples/kitchen/images/05.png",
+        "examples/kitchen/images/06.png",
+        "examples/kitchen/images/07.png",
+        "examples/kitchen/images/08.png",
+        "examples/kitchen/images/09.png",
+        "examples/kitchen/images/10.png",
+        "examples/kitchen/images/11.png",
+        "examples/kitchen/images/12.png",
+        "examples/kitchen/images/13.png",
+        "examples/kitchen/images/14.png",
+        "examples/kitchen/images/15.png",
+        "examples/kitchen/images/16.png",
+        "examples/kitchen/images/17.png",
+        "examples/kitchen/images/18.png",
+        "examples/kitchen/images/19.png"
+      ],
+      "input_shape": [
+        20,
+        3,
+        350,
+        518
+      ],
+      "input_sha256": "92b5b515510401dcbbf1582d7075a3f0c2740d83f7c0d67020d629f49a4d95c7",
+      "warmup_ms": [
+        4279.904456809163,
+        4281.09734505415,
+        4275.452219881117
+      ],
+      "forward_ms": [
+        4279.9792271107435,
+        4277.1236430853605,
+        4275.445548817515,
+        4275.1120291650295,
+        4277.761892415583,
+        4273.870733566582,
+        4278.453412465751,
+        4276.61541942507
+      ],
+      "peak_allocated_bytes": 8262266368,
+      "profile": {
+        "forward_ms": [
+          4275.989765301347,
+          4277.475646696985
+        ],
+        "module_ms": {
+          "aggregator": [
+            1488.3016189560294,
+            1490.122515708208
+          ],
+          "camera_head": [
+            6.280900910496712,
+            6.2913717702031136
+          ],
+          "depth_head": [
+            1387.6039199531078,
+            1388.0707463249564
+          ],
+          "point_head": [
+            1393.5169894248247,
+            1392.7860548719764
+          ]
+        }
+      }
+    },
+    "kitchen_25": {
+      "image_paths": [
+        "examples/kitchen/images/00.png",
+        "examples/kitchen/images/01.png",
+        "examples/kitchen/images/02.png",
+        "examples/kitchen/images/03.png",
+        "examples/kitchen/images/04.png",
+        "examples/kitchen/images/05.png",
+        "examples/kitchen/images/06.png",
+        "examples/kitchen/images/07.png",
+        "examples/kitchen/images/08.png",
+        "examples/kitchen/images/09.png",
+        "examples/kitchen/images/10.png",
+        "examples/kitchen/images/11.png",
+        "examples/kitchen/images/12.png",
+        "examples/kitchen/images/13.png",
+        "examples/kitchen/images/14.png",
+        "examples/kitchen/images/15.png",
+        "examples/kitchen/images/16.png",
+        "examples/kitchen/images/17.png",
+        "examples/kitchen/images/18.png",
+        "examples/kitchen/images/19.png",
+        "examples/kitchen/images/20.png",
+        "examples/kitchen/images/21.png",
+        "examples/kitchen/images/22.png",
+        "examples/kitchen/images/23.png",
+        "examples/kitchen/images/24.png"
+      ],
+      "input_shape": [
+        25,
+        3,
+        350,
+        518
+      ],
+      "input_sha256": "57f19e9f3ec2a67adcc02552637089f48cb41b1e657ce5447b498b5894d41112",
+      "warmup_ms": [
+        5851.710814982653,
+        5844.583840109408,
+        5843.403660692275
+      ],
+      "forward_ms": [
+        5842.4779968336225,
+        5846.7130940407515,
+        5842.98054408282,
+        5841.527692973614,
+        5841.624453663826,
+        5843.548672273755,
+        5842.7369790151715,
+        5842.93729159981
+      ],
+      "peak_allocated_bytes": 8455253504,
+      "profile": {
+        "forward_ms": [
+          5844.162859022617,
+          5840.4087619856
+        ],
+        "module_ms": {
+          "aggregator": [
+            2154.14921939373,
+            2151.9261496141553
+          ],
+          "camera_head": [
+            6.468357518315315,
+            6.447948515415192
+          ],
+          "depth_head": [
+            1841.9873034581542,
+            1840.9525640308857
+          ],
+          "point_head": [
+            1841.1051584407687,
+            1840.7900743186474
+          ]
+        }
+      }
+    }
+  }
+}
