@@ -2,6 +2,7 @@
 
 在 NVIDIA A100-SXM4 40 GB 和华为昇腾 910B2C 64 GB 上部署同一版本的 VGGT-1B，比较 FP32 几何与跟踪输出，测量前向延迟，并验证 DPT 位置编码复用、预测头并行、帧块并行及其组合。
 
+- 中期报告可[直接阅读 Markdown](reports/midterm-report.md)或[查看 PDF](reports/midterm-report.pdf)，涵盖模型部署、精度指标的计算方法、两端原始预测样例和 17 组扩展实验。
 - [使用指南](docs/usage.md)包含环境部署、权重校验、推理、精度比较和性能复现实验。
 - [scripts](scripts/) 包含实验入口和汇总工具。性能优化入口为 `benchmark_npu_optimizations.py` 和 `benchmark_npu_combinations.py`。
 - [environments](environments/) 保存两端实测环境清单，便于核对依赖。
